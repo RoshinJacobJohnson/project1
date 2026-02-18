@@ -1,0 +1,13 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# HuggingFace ecosystem
+transformers>=4.49.0        # InternVL3 is natively supported from 4.49
+peft>=0.10.0                # LoRA / QLoRA adapters
+bitsandbytes>=0.43.0        # 4-bit quantisation
+accelerate>=0.28.0          # device placement helpers used by Trainer
+
+# Data
+datasets>=2.18.0            # TextVQA via load_dataset("textvqa")
+Pillow>=10.0.0
